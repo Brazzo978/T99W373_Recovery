@@ -1,4 +1,5 @@
 # T99W373 (Snapdragon X62) Restore & Update Guide
+[🇮🇹 Leggi questa guida in Italiano (README-it.md)](README-it.md)
 
 ## ⚠️ FUNDAMENTAL PREAMBLE: EDL & TESTPOINT
 
