@@ -1,6 +1,8 @@
 # T99W373 (Snapdragon X62) Restore & Update Guide
 [🇮🇹 Leggi questa guida in Italiano (README-it.md)](README-it.md)
 
+**Requirement**: follow this guide to install [edlclient](https://github.com/1alessandro1/EDL_installation_wiki)
+
 ## ⚠️ FUNDAMENTAL PREAMBLE: EDL & TESTPOINT
 
 If the module is in **Hard Brick** and the **Bootpoint** (short circuit to 1.8V) is used to force **9008 (EDL)** mode, the device will automatically restart after about **20 seconds**.
