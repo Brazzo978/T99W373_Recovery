@@ -79,4 +79,4 @@ edl e foxusr --loader prog_firehose_lite.elf
 
 *Technical document for de-brick procedures on Qualcomm SDX62 platforms.*
 
-Written by @sam_rm502q_ae, 2026-04-21
+Written by @1alessandro1, 2026-04-21
