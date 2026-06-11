@@ -1,0 +1,9 @@
+diff --git a/edlclient/Library/firehose.py b/edlclient/Library/firehose.py
+--- a/edlclient/Library/firehose.py
++++ b/edlclient/Library/firehose.py
+@@
+             else:
+                 self.error("Couldn't find partition table, but command \"rs\" might still work !")
+-                sys.exit(0)
++                return None, None
+             return None, None

@@ -70,6 +70,7 @@ edl e foxusr --loader prog_firehose_lite.elf
 ## ⚠️ Critical Technical Notes
 
 * **MIBIB mismatch:** Do not use the `partition_complete_...mbn` file (16KB) with the `edl ws` command. The physical dump `mibib.bin` (2.5MB) is required.
+* **Missing partition table:** If `edl` exits after `Couldn't find partition table`, apply the local firehose workaround documented in [Recovering a T99W373 with a missing MIBIB partition table](docs/no-partition-table-recovery.md).
 * **EFS2 Safety:** The Full NAND Erase removes the IMEI. Proceed only if you have a backup of `manudata.bin`.
 * **Final Restore Sequence:**
 1. Execute `flash_all.sh` to rebuild the structure.
